@@ -1,16 +1,34 @@
-## Hi there 👋
+# Howdy, I'm BreezeLopez 🔧
 
-<!--
-**BreezeLopez/BreezeLopez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android developer · Reading about CS history
 
-Here are some ideas to get you started:
+**Tech I use:** TypeScript & React, Java, Python & PyTorch, C#, Python & Django, Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Interests
+
+- APIs
+- performance
+- open source
+
+### Spoken languages
+
+- Speaks Korean & Hungarian
+
+### These days
+
+- 📚 Learning Java and Kotlin
+- 🧪 Exploring distributed systems
+- 📍 Around Pittsburgh
+
+### A few things about me
+
+- 🔭 Currently building a local-first app
+- 🌱 Learning Estonian and Slovak
+- 🎯 Interested in APIs and performance
+
+### Off-screen
+
+- Enjoys baking bread and anime
+- Will happily debate editor themes
+
+_Thanks for reading — feel free to look around._
